@@ -1,0 +1,14 @@
+**/bin/
+**/obj/
+.vs/
+.vscode/
+.DS_Store
+
+.terraform/
+.terraform.lock.hcl
+*.tf
+*.tfvars
+*.tfstate*
+*.zip
+publish/
+*.user
